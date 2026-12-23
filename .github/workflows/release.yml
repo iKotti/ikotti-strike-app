@@ -1,0 +1,38 @@
+# Builds the installers for Windows and Mac and puts them on the releases page. The game's menu links to the newest ones by name.
+name: release
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { os: windows-latest, run: win, file: ikotti-strike-kurulum.exe }
+          - { os: macos-latest, run: mac, file: ikotti-strike-mac.dmg }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run ${{ matrix.run }}
+      - name: The Mac app must carry a whole signature, or Macs call it damaged
+        if: matrix.run == 'mac'
+        run: codesign --verify --deep --strict --verbose=2 "dist/mac-universal/ikotti Strike.app"
+      - uses: actions/upload-artifact@v7
+        with: { name: '${{ matrix.run }}', path: 'dist/${{ matrix.file }}', if-no-files-found: error }
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { path: out, merge-multiple: true }
+      - run: |
+          tag="v$(node -p "require('./package.json').version")"
+          gh release view "$tag" > /dev/null 2>&1 || gh release create "$tag" --title "ikotti Strike $tag" --notes "Windows: ikotti-strike-kurulum.exe, Mac: ikotti-strike-mac.dmg" --latest
+          gh release upload "$tag" out/* --clobber

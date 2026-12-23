@@ -1,0 +1,29 @@
+{
+  "name": "ikotti-strike-app",
+  "productName": "ikotti Strike",
+  "version": "1.0.0",
+  "description": "ikotti Strike for Windows and Mac",
+  "author": "ikotti",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "win": "electron-builder --win --publish never",
+    "mac": "electron-builder --mac --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.ikotti.strike",
+    "files": ["main.js", "loading.html", "logo.svg"],
+    "electronLanguages": ["tr", "en", "en-US"],
+    "npmRebuild": false,
+    "publish": null,
+    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }], "icon": "build/icon.ico" },
+    "nsis": { "oneClick": true, "perMachine": false, "runAfterFinish": true, "createDesktopShortcut": true, "createStartMenuShortcut": true, "shortcutName": "ikotti Strike", "artifactName": "ikotti-strike-kurulum.${ext}", "differentialPackage": false },
+    "mac": { "target": [{ "target": "dmg", "arch": ["universal"] }], "icon": "build/icon.icns", "category": "public.app-category.action-games", "identity": "-", "hardenedRuntime": false },
+    "dmg": { "title": "ikotti Strike", "artifactName": "ikotti-strike-mac.${ext}", "writeUpdateInfo": false, "window": { "width": 540, "height": 380 }, "contents": [{ "x": 140, "y": 180 }, { "x": 400, "y": 180, "type": "link", "path": "/Applications" }] }
+  }
+}
