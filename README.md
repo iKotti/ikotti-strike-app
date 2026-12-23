@@ -61,7 +61,7 @@ The app is not signed with a paid certificate, so your computer warns you the fi
 - **Windows:** choose **More info**, then **Run anyway**.
 - **Mac:** choose **Done**, then open **System Settings → Privacy & Security** and choose **Open Anyway**.
 
-This repository holds the full source of the app, and GitHub builds the installers from it. If you would rather not install anything, play in the browser.
+This repository holds the source of the desktop app, not of the game itself, and GitHub builds the installers from it. If you would rather not install anything, play in the browser.
 
 ## Controls
 
