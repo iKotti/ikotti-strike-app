@@ -3,7 +3,7 @@
 const { app, BrowserWindow, Menu, net, session, shell } = require('electron');
 const path = require('node:path');
 
-const SITE = 'https://ikotti-strike-alsf.onrender.com', MARK = 'id="scrTitle"' /* stands in the page of the game, but not in the waiting page of the host */, MAC = process.platform === 'darwin';
+const SITE = 'https://ikotti-strike.duckdns.org', MARK = 'id="scrTitle"' /* stands in the page of the game, but not in the waiting page of the host */, MAC = process.platform === 'darwin';
 const wait = (ms) => new Promise((ok) => setTimeout(ok, ms)), ours = (url) => { try { return new URL(url).origin === SITE; } catch { return false; } };
 let win = null, busy = false;
 
@@ -12,7 +12,7 @@ app.commandLine.appendSwitch('force_high_performance_gpu'); // laptops with two 
 app.commandLine.appendSwitch('autoplay-policy', 'no-user-gesture-required');
 app.setAppUserModelId('com.ikotti.strike');
 
-// the server sleeps when nobody plays: wait until the game itself answers, then show it
+// wait until the game itself answers, then show it
 async function enter() {
   if (busy || !win) return; busy = true;
   try {

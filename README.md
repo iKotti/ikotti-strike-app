@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/iKotti/ikotti-strike-app/releases/latest/download/ikotti-strike-kurulum.exe"><img src="media/btn-windows.png" alt="Download for Windows" height="62"></a>&nbsp;
   <a href="https://github.com/iKotti/ikotti-strike-app/releases/latest/download/ikotti-strike-mac.dmg"><img src="media/btn-mac.png" alt="Download for Mac" height="62"></a>&nbsp;
-  <a href="https://ikotti-strike-alsf.onrender.com"><img src="media/btn-browser.png" alt="Play in the browser" height="62"></a>
+  <a href="https://ikotti-strike.duckdns.org"><img src="media/btn-browser.png" alt="Play in the browser" height="62"></a>
 </p>
 
 Plant the bomb, hold the long angle, or race through every gun in the game. ikotti Strike is a fast first-person shooter for you and your friends, with bots to fill the empty places. Pick a nickname and you are in.
