@@ -8,18 +8,23 @@
 
 Plant the bomb, hold the long angle, or race through every gun in the game. ikotti Strike is a fast first-person shooter for you and your friends, with bots to fill the empty places. Pick a nickname and you are in.
 
-<p align="center"><img src="media/kabus.webp" alt="Three AWP kills in a row at night on the map KABUS" width="100%"></p>
+<p align="center"><img src="media/awpindia-night.webp" alt="Two AWP kills at night on the map AWP INDIA" width="100%"></p>
 
 ## Maps
 
+Three maps can be played by day or by night.
+
 <table>
   <tr>
-    <td width="50%"><img src="media/vaha.webp" alt="A double kill beside the fountain court of VAHA" width="100%"><br><b>VAHA</b><br>A caravan town in the sun: arches, a bazaar and a fountain court between two bomb sites.</td>
-    <td width="50%"><img src="media/balat.webp" alt="A run through the passages and the square of BALAT" width="100%"><br><b>BALAT</b><br>Painted houses, awnings and covered passages around an Istanbul square.</td>
+    <td width="33%"><img src="media/poolday.jpg" alt="The pool of POOL DAY, half by day and half by night" width="100%"><br><b>POOL DAY</b><br>Changing rooms, tiles and rubber ducks. Guns lie on the floor; the diving board sells the grenades.</td>
+    <td width="33%"><img src="media/iceworld.jpg" alt="The ice walls of ICEWORLD, half by day and half by night" width="100%"><br><b>ICEWORLD</b><br>Four blocks of ice, two teams and no time to think. The penguins do not mind.</td>
+    <td width="33%"><img src="media/awpindia.jpg" alt="The painted court of AWP INDIA, half by day and half by night" width="100%"><br><b>AWP INDIA</b><br>One bridge, two courts and very long lanes. At night a witch dances until you shoot her.</td>
   </tr>
+</table>
+<table>
   <tr>
-    <td width="50%"><img src="media/kabus-tower.jpg" alt="The tower with lit stained glass on KABUS" width="100%"><br><b>KABUS</b><br>The nightmare. Fallen leaves, lit pumpkins, and a witch who dances until you shoot her.</td>
-    <td width="50%"><img src="media/serap.webp" alt="A close fight and a long shot on SERAP" width="100%"><br><b>SERAP</b><br>The same walls as KABUS by day. Nowhere to hide from a sniper.</td>
+    <td width="50%"><img src="media/kervan.jpg" alt="The fountain court of KERVAN" width="100%"><br><b>KERVAN</b><br>A caravan town in the sun: arches, a bazaar and a fountain court between two bomb sites.</td>
+    <td width="50%"><img src="media/balat.jpg" alt="The square of BALAT with its bagel cart" width="100%"><br><b>BALAT</b><br>Painted houses, awnings and covered passages around an Istanbul square.</td>
   </tr>
 </table>
 
@@ -30,7 +35,7 @@ Plant the bomb, hold the long angle, or race through every gun in the game. ikot
 | **Classic** | Two teams, rounds and an economy. Plant the bomb or stop it. |
 | **AWP Duel** | AWP only, long lanes, one shot. |
 | **Gun Race** | Every kill hands you the next gun. The last one is the knife. |
-| **Death Match** | Everyone for themselves. Harder guns give more points. |
+| **Deathmatch** | Everyone for themselves. Harder guns give more points, and random events change the rules for a while. |
 
 There is also a practice mode, and a shooting range for learning recoil.
 
@@ -40,15 +45,15 @@ There is also a practice mode, and a shooting range for learning recoil.
 - **Smoke you can shoot holes in**, flashbangs that depend on where you look, and fire that blocks the way
 - **Bodies that fall for real**, crates that break and water that splashes
 - **Bots** at three levels, so a match works with two people or ten
-- **A loadout for each side**, with your own choice of guns and soldiers
+- **A loadout for each side**, with your own choice of guns, skins, knives, gloves and graffiti
 
 ## Play with friends
 
 <p align="center"><img src="media/menu.jpg" alt="The main menu of ikotti Strike" width="100%"></p>
 
-1. Choose **OYUN KUR** (create a game), then a mode and a map.
+1. Choose **CREATE GAME**, then a mode and a map.
 2. Send your friends the four-character room code or the invite link.
-3. They choose **ODAYA KATIL** (join a room). It works between Windows, Mac and the browser.
+3. They choose **JOIN ROOM**. It works between Windows, Mac and the browser.
 
 ## Install
 
@@ -78,6 +83,6 @@ In the app, `F11` switches full screen, and shortcuts such as `Ctrl+W` can no lo
 
 ## Good to know
 
-- The menus are in Turkish.
+- The game speaks English and Turkish. It follows the language of your browser, and you can change it under **Settings → Game → Language**.
 - The game is online only. The server sleeps when nobody plays, so the first start can take about a minute.
 - The app always opens the newest version of the game. You download it once.
