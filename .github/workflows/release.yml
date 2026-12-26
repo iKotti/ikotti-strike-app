@@ -7,10 +7,11 @@ permissions: { contents: read }
 jobs:
   build:
     strategy:
+      fail-fast: false
       matrix:
         include:
           - { os: windows-latest, run: win, file: ikotti-strike-kurulum.exe }
-          - { os: macos-latest, run: mac, file: ikotti-strike-mac.dmg }
+          - { os: macos-15-intel, run: mac, file: ikotti-strike-mac.dmg }
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
@@ -25,6 +26,7 @@ jobs:
         with: { name: '${{ matrix.run }}', path: 'dist/${{ matrix.file }}', if-no-files-found: error }
   release:
     needs: build
+    if: ${{ !cancelled() }} # one of the two may be missing: GitHub does not always have a free Mac
     runs-on: ubuntu-latest
     permissions: { contents: write }
     env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
